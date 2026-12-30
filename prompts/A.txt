@@ -1,0 +1,4 @@
+Return only three labels separated by commas, in order. Choose BILLING, DELIVERY or RETURN based on the requested action.
+1. The parcel arrived late but I only need the duplicate card charge reversed.
+2. My refund is complete. Where is my replacement parcel?
+3. The invoice is correct. I need a label to send back the jacket.

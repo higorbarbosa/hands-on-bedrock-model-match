@@ -1,0 +1,2 @@
+Write an internal note under 50 words. Include order ID, eligible amount, missing evidence and next action. Never approve before photo verification.
+Order MM-073. Customer requests USD 57. Returns system: two damaged mugs, eligible amount USD 34 after discount, shipping excluded. Receipt attached. Damage photos missing.

@@ -1,0 +1,2 @@
+Write an internal recommendation under 50 words. Include order ID, eligible refund amount, missing evidence and next action. Policy: refund only damaged units at net price after equal discount allocation. Require photo evidence before approval. Shipping is never refunded.
+MM-073: 3 mugs at USD 20 each, USD 9 order discount, USD 6 shipping. Two arrived broken. Customer wants USD 57 back. Only the receipt is attached.

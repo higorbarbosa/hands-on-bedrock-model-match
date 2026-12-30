@@ -1,0 +1,2 @@
+Return only JSON with order, total_cents, currency and tracking. Use the final record only. Missing tracking means null.
+Draft: MM-042 USD 9000 cents. Final record from checkout: order MM-042, total_cents 8250, currency USD. Invoice ID INV-903. No tracking assigned.

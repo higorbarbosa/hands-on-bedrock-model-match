@@ -1,0 +1,2 @@
+Extract only the final invoice as one JSON object. No Markdown. Keys: order (string), total_cents (integer), currency (string), tracking (null if missing).
+Order MM-042. Draft: USD 90.00. Final invoice: 2 items at USD 40 each, USD 7.50 shipping, USD 5 discount. Invoice reference INV-903.
